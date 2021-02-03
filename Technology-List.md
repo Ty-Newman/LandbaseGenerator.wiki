@@ -7,5 +7,4 @@
 * Postegres
 
 # API
-* TCGplayer API (pending acceptance)
-* Gatherer API (If denied TCGplayer)
+* TCGplayer API
